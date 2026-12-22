@@ -1,0 +1,41 @@
+cff-version: 1.2.0
+message: If you use this repository, please cite the paper below.
+type: software
+title: sequencer
+repository-code: https://github.com/ASSERT-KTH/sequencer
+authors:
+- family-names: Chen
+  given-names: Zimin
+- family-names: Kommrusch
+  given-names: Steve
+- family-names: Tufano
+  given-names: Michele
+- family-names: Pouchet
+  given-names: Louis-Noël
+- family-names: Poshyvanyk
+  given-names: Denys
+- family-names: Monperrus
+  given-names: Martin
+preferred-citation:
+  type: article
+  title: 'SEQUENCER: Sequence-to-Sequence Learning for End-to-End Program Repair'
+  authors:
+  - family-names: Chen
+    given-names: Zimin
+  - family-names: Kommrusch
+    given-names: Steve
+  - family-names: Tufano
+    given-names: Michele
+  - family-names: Pouchet
+    given-names: Louis-Noël
+  - family-names: Poshyvanyk
+    given-names: Denys
+  - family-names: Monperrus
+    given-names: Martin
+  year: 2019
+  journal: IEEE Transactions on Software Engineering
+  doi: 10.1109/TSE.2019.2940179
+  url: https://arxiv.org/abs/1901.01808
+  identifiers:
+  - type: other
+    value: arXiv:1901.01808
